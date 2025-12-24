@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", "Arial", sans-serif;
+  background-color: #f9f9f9;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 24px 0px 24px;
+  background-color: white;
+  color: black;
+}
+
+header .menu-logo button {
+  width: 24px;
+  height: 24px;
+  top: 16px;
+  left: 24px;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+header .logo {
+  width: 90px;
+  height: 20px;
+  cursor: pointer;
+}
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 500px;
+  height: 40px;
+  border: 1px solid #cccccc;
+  border-radius: 40px;
+  margin-right: 250px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 40px 0 0 40px;
+  background-color: #ffffff;
+}
+
+.search-bar button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  width: 57px;
+  height: 40px;
+  border: none;
+  background-color: #f8f8f8;
+  cursor: pointer;
+  border-top: 1px solid #cccccc;
+  border-bottom: 1px solid #cccccc;
+  border-left: 1px solid #cccccc;
+  border-radius: 0px 40px 40px 0px;
+}
+
+.user-icons button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  padding: 20px;
+}
+
+.content-1 {
+  display: flex;
+  flex: 3;
+}
+
+.video-player {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.video-placeholder img {
+  max-width: 952px;
+  border-radius: 10px;
+  margin: 0 20px 0 100px;
+}
+
+.video-details {
+  padding-top: 15px;
+  margin-left: 100px;
+  width: 952px;
+  justify-content: space-between;
+}
+
+.video-details h2 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.video-details p {
+  padding-top: 10px;
+}
+
+.video-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.channel-info {
+  display: flex;
+  align-items: center;
+  text-align: justify;
+}
+
+.channel-info img {
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.video-details-text {
+  width: 600px;
+  color: #606060;
+  margin-top: 10px;
+}
+
+.subscribe-button {
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  width: 150px;
+  height: 45px;
+  padding: 15px 20px;
+  cursor: pointer;
+  border-radius: 3px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.video-actions button {
+  margin-right: 10px;
+  background: none;
+  border: none;
+  font-size: 1em;
+  cursor: pointer;
+  margin-left: 9px;
+}
+
+.sidebar {
+  flex: 1;
+  margin-right: 100px;
+}
+
+.video-recommendation {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.video-recommendation img {
+  margin-right: 10px;
+  max-width: 200px;
+  max-height: 100px;
+}
+
+.video-recommendation .text-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-recommendation h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.video-recommendation .channel-name {
+  font-size: 0.9rem;
+  color: #606060;
+  margin: 4px 0;
+}
+
+.video-recommendation .views-time {
+  font-size: 0.8rem;
+  color: #606060;
+  line-height: 1.2;
+}
